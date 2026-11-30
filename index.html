@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Xing Liu</title>
+    <meta name="author" content="Xing Liu">
+    <meta name="description" content="Xing Liu — Ph.D. student at Huazhong University of Science and Technology, working on dexterous manipulation and robot learning.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta property="og:title" content="Xing Liu">
+    <meta property="og:description" content="Xing Liu — Ph.D. student at Huazhong University of Science and Technology, working on dexterous manipulation and robot learning.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://prevalenter.github.io/">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  </head>
+
+  <body>
+    <main class="page">
+      <header class="bio">
+        <div class="bio-text">
+          <h1 class="name">Xing Liu</h1>
+          <p>
+            I am a Ph.D. student at <a href="https://www.hust.edu.cn/">Huazhong University of Science and Technology (HUST)</a>, advised by Prof. <a href="http://faculty.hust.edu.cn/dinghan1/zh_CN/index.htm">Han Ding</a> and Prof. <a href="http://faculty.hust.edu.cn/yeyuan/zh_CN/index/752531/list/index.htm">Ye Yuan</a>. I work on robot learning for dexterous manipulation.
+          </p>
+          <p>
+            My research focuses on dexterous manipulation: learning in-hand skills with reinforcement learning, transferring them from simulation to real robotic hands, and building low-cost hand–glove systems for teleoperation. I am also a core developer of <a href="https://github.com/Image-Py/imagepy">ImagePy</a>, an open-source image processing framework in Python.
+          </p>
+          <p class="bio-links">
+            <a href="https://scholar.google.com/citations?user=2_cqBv8AAAAJ">Google Scholar</a> &nbsp;/&nbsp;
+            <a href="https://github.com/Prevalenter">GitHub</a>
+          </p>
+        </div>
+        <div class="bio-photo">
+          <a href="images/profile.jpg"><img src="images/profile.jpg" alt="Xing Liu" width="405" height="405"></a>
+        </div>
+      </header>
+
+      <section class="section-header">
+        <h2>Selected Publications</h2>
+        <p>
+          I'm interested in dexterous manipulation, reinforcement learning, and sim-to-real transfer. Some papers are <span class="highlight">highlighted</span>. Hover over a thumbnail to play its video.
+        </p>
+      </section>
+
+      <section class="papers">
+      <article class="paper highlighted">
+        <div class="paper-media">
+          <div class="one">
+            <div class="two">
+              <video muted loop playsinline preload="none">
+                <source src="images/dexanytwist.mp4" type="video/mp4">
+              </video>
+            </div>
+            <img src="images/dexanytwist.jpg" alt="DexAnyTwist: Learning General Dexterous Twisting with Hybrid Manipulation System Identification" width="160" height="160">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://prevalenter.github.io/dexanytwist.github.io/" class="papertitle">DexAnyTwist: Learning General Dexterous Twisting with Hybrid Manipulation System Identification</a>
+          <div class="paper-authors"><strong>Xing Liu</strong>, <span class="author">Yunlong Dong</span>, <span class="author">Jun Wan</span>, <span class="author">Linan Deng</span>, <span class="author">Feng Hua</span>, <span class="author">Yi Shen</span>, <span class="author">Min Yu</span>, <span class="author">Guijun Ma</span>, <span class="author">Cheng Cheng</span>, <span class="author">Haitao Song</span>, <span class="author">Han Ding</span>, <span class="author">Ye Yuan</span></div>
+          <div class="paper-venue"><em>National Science Review</em>, 2026</div>
+          <div class="paper-links"><a href="https://prevalenter.github.io/dexanytwist.github.io/">project page</a> / <a href="https://doi.org/10.1093/nsr/nwag351">paper</a> / <a href="https://github.com/Prevalenter/DexAnyTwist">code</a> / <a href="https://www.youtube.com/watch?v=e1vVgf3w1qc">video</a></div>
+          <p class="paper-desc">A reinforcement learning framework for general in-hand twisting that identifies the hybrid dynamics of each manipulation subsystem. Trained on 300+ objects in simulation, it transfers zero-shot to a real dexterous hand.</p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one">
+            <div class="two">
+              <video muted loop playsinline preload="none">
+                <source src="images/forpc.mp4" type="video/mp4">
+              </video>
+            </div>
+            <img src="images/forpc.jpg" alt="ForPC: Force-Aware Whole-Body Control for Precise Humanoid Cart Pushing" width="160" height="160">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://roboforpc.github.io/" class="papertitle">ForPC: Force-Aware Whole-Body Control for Precise Humanoid Cart Pushing</a>
+          <div class="paper-authors"><span class="author">ZhenYu Zou</span>, <strong>Xing Liu</strong>, <span class="author">ShiChuang Wang</span>, <span class="author">YunLong Dong</span>, <span class="author">LiNan Deng</span>, <span class="author">Feng Hua</span>, <span class="author">Jun Wan</span>, <span class="author">Cheng Cheng</span></div>
+          <div class="paper-venue"><em>arXiv</em>, 2026</div>
+          <div class="paper-links"><a href="https://roboforpc.github.io/">project page</a> / <a href="https://arxiv.org/abs/2611.08664">arXiv</a></div>
+          <p class="paper-desc">A two-stage reinforcement learning controller that lets a humanoid robot push a wheeled cart at a commanded velocity while staying balanced under changing payloads.</p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one">
+            <div class="two">
+              <video muted loop playsinline preload="none">
+                <source src="images/gex.mp4" type="video/mp4">
+              </video>
+            </div>
+            <img src="images/gex.jpg" alt="GEX: A Reproducible Exoskeleton–Hand Platform for Affordable Dexterous Manipulation" width="160" height="160">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://prevalenter.github.io/gexpro/" class="papertitle">GEX: A Reproducible Exoskeleton–Hand Platform for Affordable Dexterous Manipulation</a>
+          <div class="paper-authors"><strong>Xing Liu</strong>, <span class="author">Yunlong Dong</span>, <span class="author">Jun Wan</span>, <span class="author">Zelin Deng</span></div>
+          <div class="paper-venue"><em>arXiv</em>, 2025 &nbsp;<span class="paper-note">(under review at ICRA 2027)</span></div>
+          <div class="paper-links"><a href="https://prevalenter.github.io/gexpro/">project page</a> / <a href="https://prevalenter.github.io/GEXPRO-docs/">docs</a> / <a href="https://arxiv.org/abs/2506.04982">arXiv</a> / <a href="https://github.com/Prevalenter/GEX16">code</a> / <a href="https://youtu.be/6HM27xb_0Ug">video</a></div>
+          <p class="paper-desc">An open-source, mostly 3D-printed platform pairing a 16-DoF fully-actuated four-finger hand (GX16) with a 16-DoF exoskeleton glove (EX16) with force feedback, for under $1,500 in parts, supporting teleoperation, imitation learning, and sim-to-real RL.</p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one">
+            <div class="two">
+              <video muted loop playsinline preload="none">
+                <source src="images/llm_inhand.mp4" type="video/mp4">
+              </video>
+            </div>
+            <img src="images/llm_inhand.jpg" alt="Leveraging Large Language Models for Policy Sequence Planning in In-Hand Reorientation" width="160" height="160">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://sites.google.com/view/lmp-manipulation/" class="papertitle">Leveraging Large Language Models for Policy Sequence Planning in In-Hand Reorientation</a>
+          <div class="paper-authors"><strong>Xing Liu</strong>, <span class="author">Jun Wan</span>, <span class="author">Linan Deng</span>, <span class="author">Yunlong Dong</span>, <span class="author">Zelin Deng</span></div>
+          <div class="paper-venue"><em>Neurocomputing</em>, 2026</div>
+          <div class="paper-links"><a href="https://sites.google.com/view/lmp-manipulation/">project page</a> / <a href="https://doi.org/10.1016/j.neucom.2026.135810">paper</a> / <a href="https://www.youtube.com/watch?v=53yyJ4eWwpw">video</a></div>
+          <p class="paper-desc">An LLM plans a sequence of pre-trained RL sub-policies, with an executability check on its output, to reorient objects in hand; the system reaches 9 consecutive successes on a real robot hand.</p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one">
+            <div class="two">
+              <video muted loop playsinline preload="none">
+                <source src="images/dexremoe.mp4" type="video/mp4">
+              </video>
+            </div>
+            <img src="images/dexremoe.jpg" alt="DexReMoE: In-hand Reorientation of General Object via Mixtures of Experts" width="160" height="160">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://wj-0212.github.io/" class="papertitle">DexReMoE: In-hand Reorientation of General Object via Mixtures of Experts</a>
+          <div class="paper-authors"><span class="author">Jun Wan</span>, <strong>Xing Liu</strong>, <span class="author">Yunlong Dong</span></div>
+          <div class="paper-venue"><em>arXiv</em>, 2025</div>
+          <div class="paper-links"><a href="https://wj-0212.github.io/">project page</a> / <a href="https://arxiv.org/abs/2508.01695">arXiv</a></div>
+          <p class="paper-desc">Expert policies trained for different object shapes are combined by a mixture-of-experts router, so one controller can reorient a wide range of complex objects in hand.</p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one">
+            <a href="images/rfa_framework.jpg"><img src="images/rfa.jpg" alt="Residual Fault Adaptation for Dexterous In-Hand Manipulation Under Runtime Joint Faults" width="160" height="160"></a>
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://arxiv.org/abs/2609.17404" class="papertitle">Residual Fault Adaptation for Dexterous In-Hand Manipulation Under Runtime Joint Faults</a>
+          <div class="paper-authors"><span class="author">Linan Deng</span>, <strong>Xing Liu</strong>, <span class="author">Lin Hong</span>, <span class="author">Feng Hua</span>, <span class="author">Guijun Ma</span>, <span class="author">Zuogong Yue</span>, <span class="author">Fumin Zhang</span></div>
+          <div class="paper-venue"><em>arXiv</em>, 2026</div>
+          <div class="paper-links"><a href="https://arxiv.org/abs/2609.17404">arXiv</a></div>
+          <p class="paper-desc">A residual policy, anchored to a frozen healthy teacher, infers and compensates for hidden joint faults so in-hand manipulation keeps working when a joint fails mid-task.</p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one">
+            <a href="images/friction_framework.jpg"><img src="images/friction.jpg" alt="Neural Hysteresis Friction Modeling for Industrial Robot Dynamics Identification" width="160" height="160"></a>
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://doi.org/10.1007/s11431-025-3154-5" class="papertitle">Neural Hysteresis Friction Modeling for Industrial Robot Dynamics Identification</a>
+          <div class="paper-authors"><span class="author">Zelin Deng</span>, <strong>Xing Liu</strong>, <span class="author">Xuechun Qiao</span>, <span class="author">Yunlong Dong</span>, <span class="author">Yilin Mo</span></div>
+          <div class="paper-venue"><em>Science China Technological Sciences</em>, 2026</div>
+          <div class="paper-links"><a href="https://doi.org/10.1007/s11431-025-3154-5">paper</a></div>
+          <p class="paper-desc">Extracts friction transition states from excitation-trajectory torque data and learns a neural hysteresis friction model, improving dynamics identification accuracy for industrial robots.</p>
+        </div>
+      </article>
+      </section>
+
+      <section class="section-header">
+        <h2>Open Source</h2>
+      </section>
+
+      <section class="papers">
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one">
+            <a href="images/imagepy_full.jpg"><img src="images/imagepy.jpg" alt="ImagePy" width="160" height="160"></a>
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://github.com/Image-Py/imagepy" class="papertitle">ImagePy</a>
+          
+          <div class="paper-venue">Core developer · 1.4k+ GitHub stars</div>
+          <div class="paper-links"><a href="https://github.com/Image-Py/imagepy">GitHub</a></div>
+          <p class="paper-desc">An open-source, plugin-based image processing framework in Python (in the spirit of ImageJ), built on NumPy and pandas and easy to extend with scipy.ndimage, scikit-image, OpenCV, SimpleITK, and other libraries.</p>
+        </div>
+      </article>
+      </section>
+
+      <section class="section-header">
+        <h2>Other Publications</h2>
+        <ul class="pub-list">
+          <li><a href="https://doi.org/10.1016/j.neucom.2025.130204">Reward Shaping in Reinforcement Learning for Robotic Hand Manipulation</a><br><span class="author">Zelin Deng</span>, <span class="author">Yunlong Dong</span>, <strong>Xing Liu</strong><br><em>Neurocomputing</em>, 2025</li>
+          <li><a href="https://doi.org/10.1109/TII.2024.3399917">Switched Momentum Dynamics Identification for Robot Collision Detection</a><br><span class="author">Tan Shen</span>, <strong>Xing Liu</strong>, <span class="author">Yunlong Dong</span>, <span class="author">Liren Yang</span>, <span class="author">Ye Yuan</span><br><em>IEEE Transactions on Industrial Informatics</em>, 2024</li>
+          <li><a href="https://doi.org/10.1002/rnc.7547">A Two-Stage Bayesian Framework for Rapid Dynamics Identification in Industrial Robots</a><br><span class="author">Xuechun Qiao</span>, <span class="author">Liren Yang</span>, <strong>Xing Liu</strong>, <span class="author">Yasen Wang</span>, <span class="author">Cheng Cheng</span><br><em>International Journal of Robust and Nonlinear Control</em>, 2024</li>
+          <li><a href="https://doi.org/10.1016/j.neucom.2024.128471">Reward Shaping via Expectation Maximization Method</a><br><span class="author">Zelin Deng</span>, <strong>Xing Liu</strong>, <span class="author">Yunlong Dong</span><br><em>Neurocomputing</em>, 2024</li>
+          <li><a href="https://doi.org/10.1021/acs.iecr.4c02220">An Industrial Fault Diagnosis Method Based on Graph Attention Network</a><br><span class="author">Yan Hou</span>, <span class="author">Jinggao Sun</span>, <strong>Xing Liu</strong>, <span class="author">Ziqing Wei</span>, <span class="author">Haitao Yang</span><br><em>Industrial &amp; Engineering Chemistry Research</em>, 2024</li>
+          <li><a href="https://doi.org/10.1016/j.apor.2022.103393">Learning Wave Fields Evolution in North West Pacific with Deep Neural Networks</a><br><span class="author">Zhiyi Gao</span>, <strong>Xing Liu</strong>, <span class="author">Fujiang Yv</span>, <span class="author">Juanjuan Wang</span>, <span class="author">Chuang Xing</span><br><em>Applied Ocean Research</em>, 2023</li>
+          <li><a href="https://doi.org/10.1007/s00521-023-08652-4">GRU-Based Model-Free Adaptive Control for Industrial Processes</a><br><span class="author">Jinggao Sun</span>, <span class="author">Ziqing Wei</span>, <strong>Xing Liu</strong><br><em>Neural Computing and Applications</em>, 2023</li>
+          <li><a href="https://doi.org/10.1007/s11802-022-4930-5">Learning the Spatiotemporal Evolution Law of Wave Field Based on Convolutional Neural Network</a><br><strong>Xing Liu</strong>, <span class="author">Zhiyi Gao</span>, <span class="author">Fang Hou</span>, <span class="author">Jinggao Sun</span><br><em>Journal of Ocean University of China</em>, 2022</li>
+          <li><a href="https://doi.org/10.1109/CCDC55256.2022.10033563">Energy-Efficient Motion Planning and Control for Robotic Arms via Deep Reinforcement Learning</a><br><span class="author">Tan Shen</span>, <strong>Xing Liu</strong>, <span class="author">Yunlong Dong</span>, <span class="author">Ye Yuan</span><br><em>Chinese Control and Decision Conference (CCDC)</em>, 2022</li>
+          <li><a href="https://doi.org/10.1016/j.neucom.2021.06.014">Variance Aware Reward Smoothing for Deep Reinforcement Learning</a><br><span class="author">Yunlong Dong</span>, <span class="author">Shengjun Zhang</span>, <strong>Xing Liu</strong>, <span class="author">Yu Zhang</span>, <span class="author">Tan Shen</span><br><em>Neurocomputing</em>, 2021</li>
+          <li><a href="https://doi.org/10.1360/SST-2020-0216">Detail-Attention Convolutional Neural Network for Meter Recognition</a><br><span class="author">Yunlong Dong</span>, <strong>Xing Liu</strong>, <span class="author">Ye Yuan</span>, <span class="author">Shaochun Sui</span>, <span class="author">Han Ding</span><br><em>Scientia Sinica Technologica</em>, 2020</li>
+          <li><a href="https://doi.org/10.1109/ICIBA50161.2020.9277361">Extremal Region Analysis Based Deep Learning Framework for Defects Detection</a><br><span class="author">Zelin Deng</span>, <span class="author">Xiaolong Yan</span>, <strong>Xing Liu</strong><br><em>IEEE International Conference on Information Technology, Big Data and Artificial Intelligence (ICIBA)</em>, 2020</li>
+        </ul>
+      </section>
+
+      <footer class="site-footer">
+        <p>
+          Website template from <a href="https://github.com/jonbarron/website">Jon Barron</a>.
+        </p>
+      </footer>
+    </main>
+
+    <script>
+      document.querySelectorAll('.paper').forEach(function(card) {
+        var thumb = card.querySelector('.one');
+        if (!thumb) return;
+        var video = thumb.querySelector('.two video');
+        if (!video) return;
+        if (window.matchMedia('(hover: hover)').matches) {
+          card.addEventListener('mouseenter', function() { video.play().catch(function() {}); });
+          card.addEventListener('mouseleave', function() { video.pause(); });
+        }
+        var moved = false;
+        thumb.addEventListener('touchstart', function() { moved = false; }, {passive: true});
+        thumb.addEventListener('touchmove', function() { moved = true; }, {passive: true});
+        thumb.addEventListener('touchend', function() {
+          if (moved) return;
+          var active = !card.classList.contains('hover-active');
+          document.querySelectorAll('.paper.hover-active').forEach(function(other) {
+            other.classList.remove('hover-active');
+            var ov = other.querySelector('.two video');
+            if (ov) ov.pause();
+          });
+          if (active) {
+            card.classList.add('hover-active');
+            video.play().catch(function() {});
+          }
+        }, {passive: true});
+      });
+    </script>
+  </body>
+</html>
